@@ -20,3 +20,8 @@ Each project lives in its own directory with its source files and build configur
 ├── LICENSE
 ├── README.md
 └── directory-viewer/
+```
+
+## Credits
+
+Project topics and learning exercises inspired by C programming content from Hayyoth (`https://hayyoth.org/`).
