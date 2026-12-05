@@ -1,0 +1,48 @@
+# Compiled binaries, object files, and dependency files
+*.o
+*.d
+*.out
+*.exe
+*.dll
+*.so
+*.a
+a.out
+
+# Common build directories
+build/
+out/
+bin/
+obj/
+
+# Environment variables, secrets, tokens, and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+*secret*
+*secrets*
+*credential*
+*credentials*
+*token*
+*tokens*
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.kdbx
+
+# Local config, logs, and OS/editor clutter
+*.local
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
