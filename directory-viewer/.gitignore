@@ -1,0 +1,12 @@
+directory-viewer
+# outputs and objects
+*.o
+*.d
+*.out
+*.exe
+
+
+# temp files
+*.swp
+*.swo
+*~
